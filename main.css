@@ -21,7 +21,7 @@ article{background:white;border:1px solid #dae3df}
 aside{background:#103b38;color:#fff}
 h3{color:#ffc1a9;margin:0 0 8px}
 aside p:last-child{margin:0}
-.line{display:grid;grid-template-columns:29% 1fr auto;gap:12px;align-items:center;font-size:.91rem;padding:7px 0}
+.line{display:grid;grid-template-columns:29% 1fr 6.5rem;gap:12px;align-items:center;font-size:.91rem;padding:7px 0;overflow-wrap:anywhere}
 .line div{background:#eef2ef}
 i{display:block;height:15px;background:#18736b}
 .peak{background:#de512e}
@@ -43,4 +43,4 @@ i{height:11px}
 header{font-size:.68rem}
 select{min-width:0}
 }
-
+.line b{text-align:right}

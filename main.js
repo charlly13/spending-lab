@@ -60,4 +60,3 @@ function render() {
 populate('group',groups);
 populate('metric',metrics);
 render();
-

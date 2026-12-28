@@ -100,4 +100,3 @@ if __name__ == '__main__':
         fetch()
     Path('data.js').write_text('const data = ' + json.dumps(analyze(), indent=2) + ';\n', encoding='utf8')
     budget()
-
