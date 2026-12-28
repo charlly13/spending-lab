@@ -2,3 +2,6 @@ __pycache__/
 .venv/
 *.zip
 ~$*.xlsx
+
+*.xlsx
+!budget.xlsx

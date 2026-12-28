@@ -4,7 +4,7 @@ How does the share spent on food change with household income?
 
 **PSA · 2023 family expenditure survey** · Nicole Charlly Matanguihan
 
-[Dashboard](index.html) · [Python analysis](build.py) · [Checks](test.py)
+[Live dashboard](https://nicole-matanguihan.endearingbull2.chatgpt.site/spending-lab/) · [Python analysis](build.py) · [Checks](test.py)
 
 Download the repository and open index.html in a browser. Change **area** and **per capita income** to explore the results offline. The chart highlights the largest displayed value in orange.
 
@@ -37,3 +37,5 @@ python test.py
 ```
 
 The build regenerates data.js. Reload index.html to view the results. The page uses local HTML, CSS and JavaScript with no external scripts.
+
+Keep personal copies of the workbook outside this public repository. The included workbook uses fictional transactions.
