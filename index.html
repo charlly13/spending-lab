@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family spending | Nicole Charlly Matanguihan</title>
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+<main>
+<header><span>Nicole Charlly Matanguihan</span><a href="budget.xlsx">Download Excel tracker ↗</a></header>
+<h1>Family spending</h1>
+<p class="question">How does the share spent on food change with household income?</p>
+<strong>PSA · 2023 family expenditure survey</strong>
+<form><label>Area<select id="group"></select></label><label>Per capita income<select id="metric"></select></label></form>
+<noscript>Enable JavaScript to explore this report.</noscript>
+<dl id="cards" aria-live="polite"></dl>
+<section>
+<article><h2 id="heading"></h2><div id="chart"></div></article>
+<aside><h3>What stands out</h3><p id="insight" aria-live="polite"></p><h3>Next step</h3><p>Use actual expenses to set a budget. Try editing the separate sample tracker and check which categories exceed their plans.</p></aside>
+</section>
+<details open><summary>View data (%)</summary><div id="details"></div></details>
+<p class="method">Philippine Statistics Authority, 2023 Family Income and Expenditure Survey, Table 7. Shares use each group’s total expenditure. Only six categories are shown. Housing includes utilities and fuels. The workbook uses fictional payments.</p>
+<footer><a href="README.md">Analysis and methods</a><a href="build.py">Python source</a><a href="https://openstat.psa.gov.ph/Metadata/1E3ATME0">PSA source</a></footer>
+</main>
+<script src="data.js"></script>
+<script src="report.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

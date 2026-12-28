@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 268" font-family="Segoe UI,Arial,sans-serif" fill="#103b38">
+<rect width="780" height="268" fill="#f8f8f5"/>
+<text x="32" y="46" font-size="24" font-weight="bold">Selected spending shares (%) · Philippines 2023</text>
+<g transform="translate(32 92)" font-size="19"><text>Food and drinks</text><rect x="170" y="-16" height="18" width="405.0" fill="#de512e"/><text x="712" text-anchor="end">40.9</text></g>
+<g transform="translate(32 136)" font-size="19"><text>Housing</text><rect x="170" y="-16" height="18" width="226.8" fill="#18736b"/><text x="712" text-anchor="end">22.9</text></g>
+<g transform="translate(32 180)" font-size="19"><text>Transport</text><rect x="170" y="-16" height="18" width="67.3" fill="#18736b"/><text x="712" text-anchor="end">6.8</text></g>
+<g transform="translate(32 224)" font-size="19"><text>Information</text><rect x="170" y="-16" height="18" width="33.7" fill="#18736b"/><text x="712" text-anchor="end">3.4</text></g>
+</svg>
